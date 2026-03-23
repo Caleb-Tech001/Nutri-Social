@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+google-genai
+pydantic
+python-dotenv
+python-magic
+python-multipart
