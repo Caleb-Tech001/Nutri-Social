@@ -233,3 +233,9 @@ Distributed under the **MIT License**. See `LICENSE` for more information.
 *Eat smarter. Connect deeper. Live healthier.*
 
 </div>
+
+<div align="center">
+  
+I had a messy history of API keys, multiple deployments and environment variables in my early commits. For security and professional clarity, I squashed the history/re-initialized the repo before the final submission to ensure a clean, production-ready codebase.
+
+</div>
